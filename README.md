@@ -6,8 +6,7 @@ Proyecto desarrollado en el taller **Dashboardeando** de [datdata.com](https://w
 
 ## 🖼️ Vista del reporte final
 
-![Dashboard](https://i.imgur.com/placeholder.png)
-<!-- Reemplazar con una captura de pantalla real del reporte -->
+<img width="1288" height="726" alt="image" src="https://github.com/user-attachments/assets/71180195-d68c-42c8-9b28-eaea180bc91a" />
 
 El reporte incluye:
 - KPIs de Ventas, Objetivo, Variación y %Var
@@ -22,10 +21,7 @@ El reporte incluye:
 
 ```
 📦 dashboard-objetivos-venta
- ┣ 📂 datos
- ┃ ┗ 📄 Objetivos_ventas_20260219.xlsx   # Fuente de datos principal
- ┣ 📂 dax
- ┃ ┗ 📄 Tabla_calendario_DAX.txt         # Código DAX de la tabla calendario
+ ┣ 📄 Objetivos_ventas_20260219.xlsx   # Fuente de datos principal
  ┣ 📄 Dashboard_Objetivos_Venta.pbix     # Archivo Power BI
  ┗ 📄 README.md
 ```
@@ -45,17 +41,6 @@ El archivo Excel contiene tres hojas que forman el modelo estrella del reporte:
 **Cobertura geográfica:** 13 ciudades en América — Argentina, Brasil, Canada, Chile, Colombia, Estados Unidos, México, Perú, Uruguay y Venezuela, organizadas en 3 regiones (Norte, Central, Sur).
 
 **Período:** enero a diciembre 2025.
-
----
-
-## 📅 Tabla Calendario (DAX)
-
-Se incluyen dos versiones de la tabla calendario calculada en DAX:
-
-- **`Calendario_v1`** — versión completa con columnas de semana, día de la semana y cierre de semana. Ideal para análisis detallados.
-- **`Calendario_v2`** — versión simplificada con columnas esenciales de año, trimestre y mes. Recomendada para modelos más livianos.
-
-Ambas se generan dinámicamente a partir del rango de fechas de la tabla de hechos.
 
 ---
 
